@@ -29,6 +29,8 @@
   </tr>
 </table>
 
+Last updated: Sat Nov 28 13:49:54 CET 2026
+
 ## 🧩 Plugins
 
 
