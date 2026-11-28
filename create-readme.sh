@@ -3,7 +3,7 @@
 ### https://github.com/orgs/awesome-jellyfin/discussions/778
 
 set -x
-#set -eou pipefail
+# set -eou pipefail
 
 source .env
 README="README.md"
@@ -13,12 +13,11 @@ if ! [[ -f $README ]]; then
   exit 1
 fi
 
-cp README.md README.md.bak
+cp -n README.md README.md.bak
 
 cat $README | grep github.com | sed 's/.*(//g' | sed 's/).*//g' | grep github | sed 's|https://github.com/||g' > domains.txt
 domains=$(cat domains.txt)
-cp domainds.txt domains.txt.bak
-
+cp domains.txt domains.txt.bak
 
 table="table.md"
 table_final="table-final.md"
@@ -59,6 +58,6 @@ for repo in ${domains[@]}; do
   escaped=$(printf '%s\n' "$original_line" | sed 's/[][\/.^$*|]/\\&/g')
 
   sed -i "s|$escaped|$new_line|g" "$README"
-  sed -i "/$repo/d" domains.txt
+  sed -i "|$repo|d" domains.txt && echo "Gelöscht"
 
 done

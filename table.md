@@ -1,3 +1,5 @@
+| Repo | Stars | Last commit |
+|----------|----------|----------|
 | https://github.com/ZL154/AchievementBadges_for_Jellyfin | 86 | 2026-11-06T04:08:43Z |
 | https://github.com/pa-philos/jellyfin-plugin-animated-covers | 7 | 2026-08-29T22:38:48Z |
 | https://github.com/AHouseOfBards/Bonfire-JellyProfiles | 148 | 2026-11-17T17:30:47Z |

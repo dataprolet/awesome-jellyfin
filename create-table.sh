@@ -14,8 +14,8 @@ fi
 
 domains=($(cat $README | grep github.com | sed 's/.*(//g' | sed 's/).*//g' | grep github | sed 's|https://github.com/||g'))
 
-table="table.md"
-table_final="table-final.md"
+table="table-temp.md"
+table_final="table.md"
 
 for repo in ${domains[@]}; do
 
